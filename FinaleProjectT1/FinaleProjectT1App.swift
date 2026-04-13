@@ -11,7 +11,7 @@ import SwiftUI
 struct FinaleProjectT1App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SplashScreen() // Start with the Splash, not ContentView!
         }
     }
 }
